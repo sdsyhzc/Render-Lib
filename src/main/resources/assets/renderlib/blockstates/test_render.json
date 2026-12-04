@@ -1,0 +1,5 @@
+{
+  "variants": {
+    "": { "model": "renderlib:block/test_render_geo" }
+  }
+}

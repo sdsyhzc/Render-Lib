@@ -1,0 +1,24 @@
+modLoader="javafml"
+loaderVersion="[49,)"
+license="MIT"
+
+[[mods]]
+modId="renderlib"
+version="1.0.0"
+displayName="HBM Render Core"
+authors="YourName"
+description='''A custom model loader core.'''
+
+[[dependencies.renderlib]]
+    modId="forge"
+    mandatory=true
+    versionRange="[49,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.renderlib]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20.4,1.21)"
+    ordering="NONE"
+    side="BOTH"
