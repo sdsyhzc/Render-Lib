@@ -17,8 +17,8 @@ public class TestRenderRenderer extends AbstractMachineRenderer<TestRenderBlockE
                                  MultiBufferSource buffer, int packedLight, int packedOverlay) {
         BlockState state = ExampleRegistry.TEST_RENDER_BLOCK.get().defaultBlockState();
         net.minecraft.client.resources.model.BakedModel model = net.minecraft.client.Minecraft.getInstance().getBlockRenderer().getBlockModel(state);
-        System.out.println("Model missing? " + (model == net.minecraft.client.Minecraft.getInstance().getModelManager().getMissingModel()));
-        System.out.println("Quads: " + model.getQuads(state, null, net.minecraft.util.RandomSource.create()).size());
+       // System.out.println("Model missing? " + (model == net.minecraft.client.Minecraft.getInstance().getModelManager().getMissingModel()));
+        //System.out.println("Quads: " + model.getQuads(state, null, net.minecraft.util.RandomSource.create()).size());
         renderBlockModel(state, poseStack, buffer, packedLight, packedOverlay);
     }
 }
